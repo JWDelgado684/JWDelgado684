@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hello there, I'm JWDelgado684 🔐
 
-<!--
-**JWDelgado684/JWDelgado684** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Learning by breaking. Technical writer.
 
-Here are some ideas to get you started:
+Code and coffee. Rust & Linux • chess & bug bounties • learning German & Hungarian ✨
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**When I'm not coding:** Into fantasy books. Weekends are for side projects and long walks.
+
+**Random fact:** My first program was a calculator in BASIC.
+
+**Currently:** Learning Dart and Ruby; Exploring web performance; Building a tool that scratches my own itch.
+
+**Things I build with:** `Kotlin` · `Rust & Linux` · `SQL` · `JavaScript` · `Java` · `Zig`
+
+**Who am I:** Technical writer · Go.
+
+Have a good one!
